@@ -1,0 +1,43 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:#f8fafc;color:#1e293b;line-height:1.6}
+.wrap{max-width:1100px;margin:0 auto;padding:16px 14px 60px}
+header.top{background:linear-gradient(135deg,#1e40af,#2563eb);color:#fff;border-radius:16px;padding:22px 20px;margin-bottom:14px}
+header.top h1{font-size:24px;letter-spacing:1px}
+header.top p{opacity:.85;font-size:13px;margin-top:4px}
+.progress-row{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:13px}
+.bar{flex:1;height:10px;background:rgba(255,255,255,.25);border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;width:0;background:#fbbf24;border-radius:99px;transition:width .25s}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button,.btn{border:1px solid #cbd5e1;background:#fff;color:#1e40af;border-radius:99px;padding:6px 14px;font-size:13px;cursor:pointer;text-decoration:none}
+button.active{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
+button:hover,.btn:hover{box-shadow:0 1px 4px rgba(30,64,175,.18)}
+.alpha{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 16px}
+.alpha button{padding:3px 9px;font-size:12px;border-radius:8px}
+h2.sec{font-size:18px;color:#1e3a8a;margin:26px 0 4px;padding-left:10px;border-left:4px solid #2563eb}
+p.secnote{font-size:12px;color:#64748b;margin-bottom:12px;padding-left:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;cursor:pointer;position:relative;transition:box-shadow .15s;min-width:0;overflow-wrap:anywhere}
+.card:hover{box-shadow:0 2px 10px rgba(30,64,175,.10)}
+.card .w{font-size:20px;font-weight:700;color:#1d4ed8}
+.card.t1 .w{color:#ea580c}
+.card .ipa{font-size:13px;color:#64748b}
+.card .gloss{font-size:14px;margin-top:4px}
+.card .coll{font-size:12px;color:#0f766e;margin-top:6px}
+.card .ex{font-size:12px;color:#475569;margin-top:4px;font-style:italic}
+.card .check{position:absolute;top:10px;right:12px;font-size:15px;color:#cbd5e1}
+.card.done{opacity:.45}
+.card.done .check{color:#16a34a}
+.card.done .w{text-decoration:line-through}
+.essay-cat{margin-top:8px}
+.essay-item{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:10px 14px;margin-bottom:8px}
+.essay-item .en{font-weight:600;color:#1e3a8a;font-size:14px}
+.essay-item .cn{font-size:13px;color:#475569;margin-top:2px}
+.tag{display:inline-block;font-size:11px;color:#b45309;background:#fef3c7;border-radius:6px;padding:0 7px;margin-left:8px;vertical-align:1px}
+footer{margin-top:34px;font-size:12px;color:#94a3b8;text-align:center}
+@media(max-width:640px){
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.card .w{font-size:17px}
+.card .ex{display:none}
+header.top h1{font-size:20px}
+}
+@media(max-width:400px){.grid{grid-template-columns:minmax(0,1fr)}}
